@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Hemant Jibhkate 👋
 
-<!--
-**hemantjibhkate13/hemantjibhkate13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Engineer** with 3.5+ years building large-scale pipelines at 
+Deutsche Telekom Group.
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+`PySpark` `Apache Airflow` `GCP` `BigQuery` `Delta Lake` `Python` `SQL`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Building
+- 📡 Real-time Kafka + Spark Streaming pipeline (see pinned repo)
+- 🤖 RAG pipeline using LangChain + Gemini + ChromaDB
+
+## 📜 Certifications
+- GCP Professional Data Engineer ✅
+- GCP Associate Cloud Engineer ✅  
+- Microsoft Fabric Data Engineer Associate ✅
+
+## 📬 Let's Connect
+[LinkedIn](https://linkedin.com/in/hemant-jibhkate) | 
+hemantjibhkate13@gmail.com
